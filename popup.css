@@ -1,0 +1,88 @@
+:root {
+  color-scheme: light dark;
+  font-family: Inter, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  background: #111827;
+  color: #f9fafb;
+}
+
+.popup {
+  padding: 16px;
+}
+
+h1 {
+  margin: 0 0 14px;
+  font-size: 18px;
+}
+
+.field,
+.check {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  margin-bottom: 12px;
+  font-size: 13px;
+}
+
+.check {
+  flex-direction: row;
+  align-items: center;
+  gap: 10px;
+}
+
+input[type="number"] {
+  border: 1px solid #374151;
+  border-radius: 8px;
+  padding: 10px 12px;
+  font-size: 13px;
+  background: #1f2937;
+  color: inherit;
+}
+
+input[type="checkbox"] {
+  width: 16px;
+  height: 16px;
+}
+
+.actions {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 8px;
+  margin-top: 8px;
+}
+
+button {
+  border: 0;
+  border-radius: 8px;
+  padding: 10px 12px;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+button:disabled {
+  opacity: 0.45;
+  cursor: not-allowed;
+}
+
+.secondary {
+  background: #374151;
+  color: #f9fafb;
+}
+
+.danger {
+  background: #dc2626;
+  color: #fff;
+}
+
+.status {
+  margin: 12px 0 0;
+  min-height: 48px;
+  font-size: 12px;
+  line-height: 1.45;
+  color: #d1d5db;
+}

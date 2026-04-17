@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>ChatGPT Bulk Delete</title>
+    <link rel="stylesheet" href="popup.css">
+  </head>
+  <body>
+    <main class="popup">
+      <h1>ChatGPT Bulk Delete</h1>
+
+      <label class="field">
+        <span>Keep newest conversations</span>
+        <input id="keepNewest" type="number" min="0" step="1" value="0">
+      </label>
+
+      <label class="field">
+        <span>Delete limit</span>
+        <input id="deleteLimit" type="number" min="1" step="1" placeholder="All matching">
+      </label>
+
+      <label class="check">
+        <input id="confirmDelete" type="checkbox">
+        <span>I understand this cannot be undone</span>
+      </label>
+
+      <div class="actions">
+        <button id="previewButton" class="secondary" type="button">Preview</button>
+        <button id="deleteButton" class="danger" type="button" disabled>Delete</button>
+        <button id="cancelButton" class="secondary" type="button">Stop</button>
+      </div>
+
+      <p id="status" class="status">Open ChatGPT in the current tab, then run a preview.</p>
+    </main>
+
+    <script src="popup.js"></script>
+  </body>
+</html>
